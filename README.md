@@ -4,9 +4,10 @@ A soft cel-shading post-process for Outer Wilds.
 
 ## Screenshots
 
-![The Hearthian ship against a planet and starfield, with cel-shaded colors.](images/outer-wilds-cel-shader-ship.png)
+![Cel-shaded screenshot of the sun on Ember Twin](images/outer-wilds-cel-shader-sun.png)
 
-![The sun and an orbital structure, rendered with cel-shaded colors.](images/outer-wilds-cel-shader-sun.png)
+![Cel-shaded screenshot of the ship](images/outer-wilds-cel-shader-ship.png)
+
 
 ## Install
 
