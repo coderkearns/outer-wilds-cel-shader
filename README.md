@@ -2,6 +2,12 @@
 
 A soft, Breath of the Wild-inspired cel-shading post-process for Outer Wilds.
 
+## Screenshots
+
+![The Hearthian ship against a planet and starfield, with cel-shaded colors.](images/outer-wilds-cel-shader-ship.png)
+
+![The sun and an orbital structure, rendered with cel-shaded colors.](images/outer-wilds-cel-shader-sun.png)
+
 ## Install
 
 Requires Outer Wilds **1.1.16.1372** and OWML **2.16.3**.
