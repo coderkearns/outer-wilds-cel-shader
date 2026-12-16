@@ -4,7 +4,10 @@
   "author": "CoderKearns",
   "name": "BotW Cel Shader",
   "uniqueName": "CoderKearns.BotWCelShader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "owmlVersion": "2.16.3",
-  "dependencies": []
+  "dependencies": [],
+  "donateLinks": [
+    "https://github.com/coderkearns/outer-wilds-cel-shader"
+  ]
 }

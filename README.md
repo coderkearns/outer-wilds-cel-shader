@@ -13,7 +13,7 @@ A soft, Breath of the Wild-inspired cel-shading post-process for Outer Wilds.
 Requires Outer Wilds **1.1.16.1372** and OWML **2.16.3**.
 
 1. Close Outer Wilds.
-2. Download [`CoderKearns.OuterWildsCelShader.zip`](https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest) from the latest release.
+2. Download [`CoderKearns.OuterWildsCelShader.zip`](https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest/download/CoderKearns.OuterWildsCelShader.zip). Do not download GitHub's **Source code (zip)**; it contains project files, not an installable mod.
 3. Drag the ZIP into OWML Mod Manager and install it.
 4. Enable **BotW Cel Shader**, then launch Outer Wilds.
 
