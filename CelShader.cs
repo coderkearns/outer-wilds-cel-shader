@@ -2,14 +2,18 @@ using OWML.Common;
 using OWML.ModHelper;
 using UnityEngine;
 
-namespace BotWCelShader
+namespace CelShader
 {
 
-public class BotWCelShader : ModBehaviour
+
+
+public class CelShader : ModBehaviour
 {
+
     private AssetBundle _bundle;
     private Shader _shader;
-    private BotWCelEffect _effect;
+    
+private CelShaderEffect _effect;
     private bool _effectEnabled = true;
     private int _bands = 4;
     private float _outlineStrength = 0.35f;
@@ -28,16 +32,16 @@ public class BotWCelShader : ModBehaviour
 
     public void Start()
     {
-        _bundle = ModHelper.Assets.LoadBundle("assets/botw-cel");
-        _shader = _bundle.LoadAsset<Shader>("Assets/BotWCel.shader");
+        _bundle = ModHelper.Assets.LoadBundle("assets/cel-shader");
+        _shader = _bundle.LoadAsset<Shader>("Assets/CelShader.shader");
         if (_shader == null)
         {
-            throw new System.InvalidOperationException("BotWCel.shader is missing from assets/botw-cel.");
+            throw new System.InvalidOperationException("CelShader.shader is missing from assets/cel-shader.");
         }
 
         LoadManager.OnCompleteSceneLoad += OnCompleteSceneLoad;
         ApplyToMainCamera();
-        ModHelper.Console.WriteLine("Breath of the Wild cel shading loaded.", MessageType.Success);
+        ModHelper.Console.WriteLine("Cel Shader loaded.", MessageType.Success);
     }
 
     private void OnCompleteSceneLoad(OWScene previousScene, OWScene newScene)
@@ -56,7 +60,7 @@ public class BotWCelShader : ModBehaviour
             _effect = null;
         }
 
-        _effect = camera.GetComponent<BotWCelEffect>() ?? camera.gameObject.AddComponent<BotWCelEffect>();
+        _effect = camera.GetComponent<CelShaderEffect>() ?? camera.gameObject.AddComponent<CelShaderEffect>();
         _effect.Initialize(_shader, _effectEnabled, _bands, _outlineStrength, _celStrength, _smoothing);
     }
 
@@ -68,7 +72,7 @@ public class BotWCelShader : ModBehaviour
     }
 }
 
-public sealed class BotWCelEffect : MonoBehaviour
+public sealed class CelShaderEffect : MonoBehaviour
 {
     private Material _material;
     private bool _effectEnabled = true;

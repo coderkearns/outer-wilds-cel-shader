@@ -1,4 +1,4 @@
-Shader "Hidden/BotWCel"
+Shader "Hidden/CelShader"
 {
     Properties
     {

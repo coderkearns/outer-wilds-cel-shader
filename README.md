@@ -1,6 +1,6 @@
-# Outer Wilds Cel Shader
+# Cel Shader
 
-A soft, Breath of the Wild-inspired cel-shading post-process for Outer Wilds.
+A soft cel-shading post-process for Outer Wilds.
 
 ## Screenshots
 
@@ -13,11 +13,11 @@ A soft, Breath of the Wild-inspired cel-shading post-process for Outer Wilds.
 Requires Outer Wilds **1.1.16.1372** and OWML **2.16.3**.
 
 1. Close Outer Wilds.
-2. Download [`CoderKearns.OuterWildsCelShader.zip`](https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest/download/CoderKearns.OuterWildsCelShader.zip). Do not download GitHub's **Source code (zip)**; it contains project files, not an installable mod.
+2. Download [`CoderKearns.CelShader.zip`](https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest/download/CoderKearns.CelShader.zip). Do not download GitHub's **Source code (zip)**; it contains project files, not an installable mod.
 3. Drag the ZIP into OWML Mod Manager and install it.
-4. Enable **BotW Cel Shader**, then launch Outer Wilds.
+4. Enable **Cel Shader**, then launch Outer Wilds.
 
-The release ZIP contains the mod and shader bundle. You do not need Unity, Mono, or a compiler to install it. For manual installation, extract the ZIP into `OWML/Mods/CoderKearns.BotWCelShader/`.
+The release ZIP contains the mod and shader bundle. You do not need Unity, Mono, or a compiler to install it. For manual installation, extract the ZIP into `OWML/Mods/CoderKearns.CelShader/`.
 
 ## Settings
 
@@ -33,7 +33,7 @@ Change these in OWML Mod Manager. The effect toggle, sliders, and band count upd
 
 Developers need Unity **2019.4.39f1** with **Windows Build Support (Mono)**, OWML assemblies, Mono `mcs`, `jq`, `zip`, and GitHub CLI `gh`.
 
-1. In `unity/`, open Unity and run **Tools → Build BotW Cel Shader AssetBundle**. This targets the game's Windows x64 renderer and writes `assets/botw-cel`.
+1. In `unity/`, open Unity and run **Tools → Build Cel Shader AssetBundle**. This targets the game's Windows x64 renderer and writes `assets/cel-shader`.
 2. From the repository root, run `scripts/build.sh` to compile the mod into `bin/Debug/`.
 3. Bump `version` in `manifest.json`, commit and push, then run `scripts/release.sh "Release notes"`. It creates a release ZIP with install files at its root.
 

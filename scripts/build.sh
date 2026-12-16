@@ -16,8 +16,9 @@ for assembly in \
 done
 
 mkdir -p "$OUT"
+rm -f "$OUT/BotWCelShader.dll" "$OUT/assets/botw-cel"
 mcs -target:library -langversion:latest \
-  -out:"$OUT/BotWCelShader.dll" \
+  -out:"$OUT/CelShader.dll" \
   -r:"$OWML/netstandard.dll" \
   -r:"$OWML/Assembly-CSharp.dll" \
   -r:"$OWML/OWML.Common.dll" \
@@ -26,12 +27,12 @@ mcs -target:library -langversion:latest \
   -r:"$OWML/UnityEngine.dll" \
   -r:"$OWML/UnityEngine.CoreModule.dll" \
   -r:"$OWML/UnityEngine.AssetBundleModule.dll" \
-  "$ROOT/BotWCelShader.cs"
+  "$ROOT/CelShader.cs"
 
 cp "$ROOT/manifest.json" "$ROOT/default-config.json" "$OUT/"
-if [[ -f "$ROOT/assets/botw-cel" ]]; then
+if [[ -f "$ROOT/assets/cel-shader" ]]; then
   mkdir -p "$OUT/assets"
-  cp "$ROOT/assets/botw-cel" "$OUT/assets/botw-cel"
+  cp "$ROOT/assets/cel-shader" "$OUT/assets/cel-shader"
 else
-  printf 'Warning: assets/botw-cel is absent; Unity must build it before installing this mod.\n' >&2
+  printf 'Warning: assets/cel-shader is absent; Unity must build it before installing this mod.\n' >&2
 fi
