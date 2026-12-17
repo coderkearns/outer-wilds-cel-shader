@@ -9,6 +9,12 @@ A soft cel-shading post-process for Outer Wilds.
 ![Cel-shaded screenshot of the ship](images/outer-wilds-cel-shader-ship.png)
 
 
+<a href="owmods://install-url/https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest/download/CoderKearns.CelShader.zip"><img src="https://img.shields.io/badge/Install%20in-OWML-6842c2?style=for-the-badge" alt="Install in OWML"></a>
+
+GitHub blocks clickable links to custom protocols. If the button does not open OWML Mod Manager, copy this link into your browser's URL bar and press Enter:
+
+`owmods://install-url/https://github.com/coderkearns/outer-wilds-cel-shader/releases/latest/download/CoderKearns.CelShader.zip`
+
 ## Install
 
 Requires Outer Wilds **1.1.16.1372** and OWML **2.16.3**.
